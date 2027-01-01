@@ -30,7 +30,7 @@ The website is a single-page layout, designed to work on both desktop and mobile
 1. Clone the repository:
 
    ```bash
-   git clone YOUR-REPOSITORY-LINK
+   git clone https://github.com/sabinshm/portfolio.git
    ```
 
 2. Open the project folder.

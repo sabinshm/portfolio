@@ -3,6 +3,7 @@
 A personal portfolio website built to introduce myself, showcase some of my projects, and share my experience as a Computer and Communications Engineering student.
 
 **Live website:** [View my portfolio](https://sabinshm.github.io/portfolio/)
+**GitHub Repository:** https://github.com/sabinshm/portfolio
 
 ## About the project
 

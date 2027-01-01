@@ -57,3 +57,30 @@ window.addEventListener("scroll", () => {
 
   lastScroll = currentScroll;
 });
+function checkAnswer(answer) {
+
+    const result = document.getElementById("quiz-result");
+
+    if (answer === 16) {
+        result.textContent = "Correct! 5 + 3 = 8, and 8 × 2 = 16.";
+        result.className = "correct-answer";
+    } else {
+        result.textContent = "Not quite! Try calculating it step by step.";
+        result.className = "wrong-answer";
+    }
+
+}
+
+function generateColor() {
+
+    const color =
+        "#" + Math.floor(Math.random() * 16777215)
+        .toString(16)
+        .padStart(6, "0");
+
+    const preview = document.getElementById("colorPreview");
+
+    preview.style.backgroundColor = color;
+    preview.textContent = color.toUpperCase();
+
+}
